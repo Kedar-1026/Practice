@@ -1,0 +1,3 @@
+FROM UBUNTU
+MAINTAINER name kedar
+LABEL this is the first image
